@@ -1,0 +1,100 @@
+123456,C++ Primer,Lippman,Pearson,2012180180,180
+123457,C Programming Language,Kernighan,Prentice Hall,2006150150,150
+123458,Python Crash Course,Matthes,No Starch Press,2022200200,200
+123459,Java: The Complete Reference,Schildt,McGraw-Hill,2021160160,160
+123460,JavaScript: The Good Parts,Crockford,O'Reilly,2008120120,120
+123461,Clean Code,Martin,Pearson,2008140140,140
+123462,Design Patterns,Gamma,Addison-Wesley,1994110110,110
+123463,Introduction to Algorithms,CLRS,MIT Press,2022190190,190
+123464,Operating System Concepts,Silberschatz,Wiley,2018130130,130
+123465,Database System Concepts,Korth,McGraw-Hill,2020150150,150
+123466,Head First Java,Sierra,O'Reilly,2022170170,170
+123467,Effective C++,Meyers,Addison-Wesley,2005100100,100
+123468,Learning Python,Lutz,O'Reilly,2021180180,180
+123469,C++ Concurrency in Action,Williams,Manning,20199090,90
+123470,Node.js Design Patterns,Buonanno,Packt,20208080,80
+123471,React Quickly,Björk,Manning,2021110110,110
+123472,Redis in Action,Carlson,Manning,20137070,70
+123473,MongoDB: The Definitive Guide,Chodorow,O'Reilly,20199595,95
+123474,Kubernetes in Action,Luksa,Manning,20208585,85
+123475,Docker Deep Dive,Aulton,TechBookHunter,2021105105,105
+123476,Rust Programming Language,Klabnik,O'Reilly,2023130130,130
+123477,Go Programming Language,Donovan,Addison-Wesley,2015115115,115
+123478,Swift Programming: The Big Nerd Ranch Guide,Mathias,Big Nerd Ranch,20217575,75
+123479,Kotlin in Action,Beck,Manning,20179090,90
+123480,TypeScript Deep Dive,Burgess,Leanpub,20228080,80
+123481,Machine Learning Yearning,Ng,DeepLearning.AI,2018140140,140
+123482,Deep Learning,Goodfellow,MIT Press,2016160160,160
+123483,Computer Networking: A Top-Down Approach,Kurose,Pearson,2021120120,120
+123484,Cryptography Engineering,Ferguson,Wiley,20106060,60
+123485,Artificial Intelligence: A Modern Approach,Russell,Pearson,2020150150,150
+123486,Unity in Action,Barnes,Manning,20219595,95
+123487,Unreal Engine 5: The Complete Guide,Smith,Packt,20238585,85
+123488,iOS Programming: The Big Nerd Ranch Guide,Conway,Big Nerd Ranch,20227070,70
+123489,Android Programming: The Big Nerd Ranch Guide,Murphy,Big Nerd Ranch,20218080,80
+123490,Flutter in Action,Beck,Manning,2020100100,100
+123491,Django for Professionals,Mezzacca,Django for APIs,2022110110,110
+123492,Flask Web Development,Grinberg,O'Reilly,20189090,90
+123493,FastAPI in Action,Woods,Manning,20237575,75
+123494,Laravel: Up & Running,Stauffer,O'Reilly,20218585,85
+123495,Symfony 6: The Fast Track,Potencier,Symfony,20226565,65
+123496,Vue.js 3 Cookbook,Padilla,Packt,20219595,95
+123497,Angular Cookbook,Goswami,Packt,20228080,80
+123498,Svelte and SvelteKit,Rich Harris,O'Reilly,20237070,70
+123499,GraphQL in Action,Mordechaev,Manning,20218585,85
+123500,RESTful Web APIs,Amundsen,O'Reilly,20136060,60
+123501,Elasticsearch in Action,Gormley,Manning,20157575,75
+123502,PostgreSQL 14 Administration Cookbook,Bancilhon,Packt,20229090,90
+123503,MySQL 8 Cookbook,Das,Packt,20208585,85
+123504,SQL Performance Explained,Petropoulos,Leanpub,20197070,70
+123505,NoSQL Distilled,Sadalage,Addison-Wesley,20136565,65
+123506,Git Pro,Chacon,Apress,2014100100,100
+123507,GitHub Actions in Action,Hargreaves,Manning,20228080,80
+123508,Jenkins: The Definitive Guide,Hudson,O'Reilly,20115555,55
+123509,CI/CD with Docker and Jenkins,Singh,Packt,20219595,95
+123510,Terraform: Up & Running,Brikman,O'Reilly,2021110110,110
+123511,AWS in Action,Wittig,Manning,20228585,85
+123512,Azure in Action,Marr,Manning,20217575,75
+123513,Google Cloud Platform in Action,Lowe,Manning,20197070,70
+123514,DevOps Handbook,Gene Kim,IT Revolution,20169090,90
+123515,Site Reliability Engineering,Beyer,O'Reilly,2016105105,105
+123516,Effective Python,Brett Slatkin,Addison-Wesley,2019120120,120
+123517,Fluent Python,Ramalho,O'Reilly,2022140140,140
+123518,Python for Data Analysis,McKinney,O'Reilly,2022160160,160
+123519,Pandas in Action,Karlijn Willems,Manning,2021100100,100
+123520,NumPy Cookbook,Idris,Packt,20198585,85
+123521,Matplotlib for Python Developers,Campbell,Packt,20207575,75
+123522,Scikit-Learn and TensorFlow,Géron,O'Reilly,2019110110,110
+123523,TensorFlow in Action,Moore,Manning,20219595,95
+123524,PyTorch in Action,Sagar,Manning,2022105105,105
+123525,Natural Language Processing with Python,Bird,O'Reilly,20098080,80
+123526,Computer Vision: Algorithms and Applications,Szeliski,Springer,20227070,70
+123527,Robotics: Modelling Planning and Control,Siciliano,Springer,20196565,65
+123528,Embedded Systems Programming,Barrett,O'Reilly,20188585,85
+123529,Arduino Cookbook,Margolis,O'Reilly,2021115115,115
+123530,Raspberry Pi Cookbook,Evans,O'Reilly,2020100100,100
+123531,FPGA Programming by Example,Pappas,Apress,20216060,60
+123532,High Performance Python,Gorelick,O'Reilly,20207575,75
+123533,C++ High Performance,Gregoire,Packt,20219090,90
+123534,Java Performance,Bek,O'Reilly,20218585,85
+123535,Python Performance Optimization,Goldberg,Packt,20207070,70
+123536,Security Engineering,Anderson,Wiley,20209595,95
+123537,The Web Application Hacker's Handbook,Scope,Wiley,20178080,80
+123538,Penetration Testing: A Hands-On Introduction,Krebs,No Starch Press,20217575,75
+123539,Ethical Hacking,Chapple,Pearson,2022100100,100
+123540,Reverse Engineering for Beginners,Koch,Leanpub,20216565,65
+123542,Programming Language Pragmatics,Scott,Morgan Kaufmann,20158585,85
+123543,Formal Languages and Automata Theory,Linz,Jones & Bartlett,20117070,70
+123544,Discrete Mathematics and Its Applications,Rosen,McGraw-Hill,2019130130,130
+123545,Linear Algebra for Engineers and Scientists,Hoffman,Pearson,20209090,90
+123546,Probability and Statistics for Engineers,Jay Devore,Cengage,20218080,80
+123547,Calculus: Early Transcendentals,Stewart,Cengage,2020105105,105
+123548,Game Programming Patterns,Nystrom,Genever Benning,20147575,75
+123549,Unity 2D Game Development,Frasca,Packt,20229595,95
+123550,Unreal Engine 4 Game Development,Penny,Packt,20208585,85
+123551,Godot Engine Game Development,Amos,Packt,20217070,70
+123552,WebGL Programming Guide,Amano,O'Reilly,20156565,65
+123553,Three.js Cookbook,MacDonald,Packt,20208080,80
+123554,Progressive Web Apps,Monson-Haefel,Apress,20219090,90
+123555,Web Performance Optimization,Grigorik,O'Reilly,20157575,75
+Programming Language Pragmatics,Scott,123542,Morgan Kaufmann,201585,85
